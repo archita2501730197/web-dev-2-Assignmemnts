@@ -1,0 +1,143 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#5fc3c7;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+  padding:20px;
+}
+
+/* left form */
+.eventForm{
+  width:300px;
+  display:inline-block;
+  vertical-align:top;
+  background:#fff;
+  padding:15px;
+  border-radius:8px;
+}
+
+.eventForm h3{
+  color:#2a7f8e;
+  margin-bottom:10px;
+}
+
+.form label{
+  display:block;
+  margin-top:8px;
+  font-size:14px;
+}
+
+.form input,
+.form select,
+.form textarea{
+  width:100%;
+  padding:6px;
+  margin-top:4px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+textarea{
+  height:70px;
+}
+
+.form input[type="submit"]{
+  margin-top:10px;
+  background:#5faeb8;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+/* right dashboard */
+.events{
+  width:calc(100% - 340px);
+  display:inline-block;
+  vertical-align:top;
+  margin-left:20px;
+  background:#fff;
+  padding:15px;
+  border-radius:8px;
+}
+
+.events h3{
+  color:#2a7f8e;
+  margin-bottom:10px;
+}
+
+.events button{
+  padding:6px;
+  background:#5faeb8;
+  color:white;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  font-size:13px;
+}
+
+.events button:nth-child(2){
+  margin-left:8px;
+}
+
+/* cards box */
+.cards{
+  margin-top:10px;
+  padding:15px;
+  border:1px dashed #aaa;
+  min-height:130px;
+}
+
+.para{
+  text-align:center;
+  color:gray;
+}
+
+/* event card */
+.card{
+  background:#eef7f8;
+  padding:10px;
+  margin-bottom:8px;
+  position:relative;
+}
+
+.card button{
+  background:#5faeb8;
+  color:white;
+  border:none;
+  font-size:12px;
+  padding:3px 6px;
+}
+
+/* delete */
+.dlt{
+  position:absolute;
+  top:5px;
+  right:8px;
+  color:red;
+  cursor:pointer;
+}
+
+/* dom demo */
+.domContainer{
+  margin-top:25px;
+  background:#fff;
+  padding:15px;
+  border-radius:8px;
+}
+
+.domContainer input{
+  width:100%;
+  padding:8px;
+  margin-top:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}

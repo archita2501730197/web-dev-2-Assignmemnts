@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+     
+    <div class="container">
+      <h2 style="text-align:center; color:white; margin-bottom:20px;">
+        🎯 Smart Event Dashboard
+    </h2>
+      <div class="eventForm">
+        <h3>Add New Event</h3>
+        <form class="form">
+          <label for="eventTitle"> Event Title </label>
+          <input type="text" id="eventTitle" />
+          <br />
+          <label for="eventDate"> Event Date </label>
+          <input type="date" id="eventDate" />
+          <br />
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="Conference">Conference</option>
+            <option value="WorkShop">WorkShop</option>
+            <option value="Meetup">Meetup</option>
+            <option value="Webinar">Webinar</option>
+            <option value="Social">Social</option>
+          </select>
+          <br />
+          <label for="description">Description</label>
+          <textarea id="description"></textarea>
+          <br />
+          <input type="submit" value="Add Event" />
+        </form>
+      </div>
+      <div class="events">
+        <h3>My Events</h3>
+        <button class="clearAll">Clear all Events</button>
+        <button>Add Sample Events</button>
+        <div class="cards">
+        </div>
+      </div>
+      <div class="domContainer"></div>
+      <h3>DOM Manipulation Demo</h3>
+      <input type="text" placeholder="Press any key">
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
